@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  background: #06141b;
+  color: #cde7f0;
+}
+
+.app {
+  padding: 20px;
+  background-image: linear-gradient(#0a2a33 1px, transparent 1px),
+    linear-gradient(90deg, #0a2a33 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* HEADER */
+.header h1 {
+  font-size: 50px;
+  letter-spacing: 3px;
+}
+
+.header span {
+  color: #00ffe0;
+  text-shadow: 0 0 15px #00ffe0;
+}
+
+/* ADD BAR */
+.add-bar {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.add-bar input {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #00ffe0;
+  color: white;
+}
+
+.add-bar button {
+  background: transparent;
+  border: 1px solid #00ffe0;
+  color: #00ffe0;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #0a2a33;
+  background: #081c24;
+}
+
+.highlight {
+  border-bottom: 2px solid #00ffe0;
+}
+
+/* TABLE */
+.table {
+  margin-top: 20px;
+  border: 1px solid #0a2a33;
+}
+
+.table-header,
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 12px;
+}
+
+.table-header {
+  background: #0a2a33;
+  font-size: 12px;
+}
+
+.row {
+  border-top: 1px solid #0a2a33;
+}
+
+/* STATUS */
+.pass {
+  color: #00ff9f;
+}
+
+.fail {
+  color: #ff4d6d;
+}
+
+/* INPUT */
+.row input {
+  width: 60px;
+  background: transparent;
+  border: 1px solid #0a2a33;
+  color: white;
+}
+
+.row button {
+  margin-left: 5px;
+  background: transparent;
+  border: 1px solid #0a2a33;
+  color: #cde7f0;
+  cursor: pointer;
+}
